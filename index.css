@@ -1,0 +1,11 @@
+div>p{
+    color: darkred;
+    text-align: center;
+}
+div p{
+    color: darkorchid;
+    font-size: larger;
+}
+div+p{
+    color: blue;
+}
